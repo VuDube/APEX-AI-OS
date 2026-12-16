@@ -1,0 +1,21 @@
+# Build outputs (never committed; distributed as CI artifacts)
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local environment files (secrets never belong in this repository)
+.env
+.env.*
+*.local
