@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/upstream-source.schema.json",
+  "title": "APEX upstream source record",
+  "description": "One entry of sources/upstream-registry.json. Implements AGENTS.md §1.3 and ProductBrief §18. Licence claims require observation at a pinned commit, not memory.",
+  "type": "object",
+  "properties": {
+    "source_id": { "type": "string", "pattern": "^SRC-\\d{2}$" },
+    "name": { "type": "string", "minLength": 2 },
+    "url": { "type": "string", "format": "uri" },
+    "kind": { "type": "string", "enum": ["github-repo", "gist", "website", "github-profile", "none-supplied"] },
+    "pinned_commit": { "type": ["string", "null"], "pattern": "^[0-9a-f]{40}$|^unaudited$" },
+    "pinned_at": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "license_observed": { "type": ["string", "null"], "description": "SPDX or factual description observed at the pinned ref; null when not yet audited." },
+    "audit_status": { "type": "string", "enum": ["pending_audit", "audited_reference_only", "audited_compatible", "quarantined", "excluded"] },
+    "adoption_decision": { "type": "string", "enum": ["adopt", "adapt", "reference", "quarantine", "exclude", "deferred"] },
+    "treatment_notes": { "type": "string", "maxLength": 1000, "description": "Factual notes; PDF-derived claims marked as such until independently verified." },
+    "provenance_ref": { "type": ["string", "null"] }
+  },
+  "required": ["source_id", "name", "url", "kind", "audit_status", "adoption_decision", "treatment_notes"],
+  "additionalProperties": false
+}

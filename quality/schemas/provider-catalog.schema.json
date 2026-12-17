@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/provider-catalog.schema.json",
+  "title": "APEX BYOK provider catalogue document",
+  "description": "Wrapper document for providers/catalog.json. Entries must satisfy provider.schema.json. BYOK-only in v1 (ADR-0003): no keys, no router.",
+  "type": "object",
+  "properties": {
+    "schema": { "const": "provider/catalog.schema.json#v1" },
+    "generator_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "byok_policy": {
+      "type": "object",
+      "properties": {
+        "model": { "const": "bring-your-own-key" },
+        "key_storage_rule": { "type": "string" },
+        "router_in_v1": { "type": "boolean" },
+        "router_decision_ref": { "type": "string" }
+      },
+      "required": ["model", "key_storage_rule", "router_in_v1"],
+      "additionalProperties": false
+    },
+    "providers": { "type": "array", "items": { "$ref": "provider.schema.json" } },
+    "admission_note": { "type": "string", "maxLength": 1000 }
+  },
+  "required": ["schema", "generator_version", "byok_policy", "providers"],
+  "additionalProperties": false
+}

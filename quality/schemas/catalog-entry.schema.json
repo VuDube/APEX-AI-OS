@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/catalog-entry.schema.json",
+  "title": "APEX catalogue entry",
+  "description": "One capability record in a generated catalogue index. Statuses follow core/evidence-policy.md; compatibility follows core/capability-tiers.md.",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "kind": { "type": "string", "enum": ["skill", "agent", "workflow"] },
+    "title": { "type": "string", "minLength": 3, "maxLength": 120 },
+    "description": { "type": "string", "minLength": 10, "maxLength": 1024 },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "category": { "type": "string", "minLength": 3 },
+    "license": { "type": "string", "minLength": 3 },
+    "provenance": { "type": "string", "enum": ["original", "imported", "adapted"] },
+    "risk_tier": { "type": "string", "enum": ["T0", "T1", "T2", "T3", "T4"] },
+    "status": { "type": "string", "enum": ["not_assessed", "planned", "implemented", "schema_validated", "integration_tested", "device_tested", "deprecated", "unsupported"] },
+    "path": { "type": "string", "pattern": "^[A-Za-z0-9/._-]+$" },
+    "content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "compatibility": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "host": { "type": "string", "minLength": 2 },
+          "tier": { "type": "string", "enum": ["A_native_verified", "B_rich_supported", "C_prompt_or_api_assisted", "D_reference_only"] },
+          "status": { "type": "string", "enum": ["not_assessed", "planned", "implemented", "schema_validated", "integration_tested", "device_tested", "deprecated", "unsupported"] },
+          "tested_host_version": { "type": ["string", "null"] }
+        },
+        "required": ["host", "tier", "status"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["id", "kind", "title", "description", "version", "category", "license", "provenance", "risk_tier", "status", "path", "content_sha256"],
+  "additionalProperties": false,
+  "$comment": "compatibility is intentionally OPTIONAL: at foundation every capability inherits the host-level matrix in compatibility.json. A per-capability entry may only appear here once an adapter records a tested per-capability override (evidence per core/evidence-policy.md)."
+}

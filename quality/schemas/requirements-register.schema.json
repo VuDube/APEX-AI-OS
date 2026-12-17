@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/requirements-register.schema.json",
+  "title": "APEX requirements register",
+  "description": "Machine-readable register per AGENTS.md §2.1. Every mandatory ProductBrief acceptance criterion maps to a test or documented manual verification.",
+  "type": "object",
+  "properties": {
+    "schema": { "const": "requirements-register.schema.json#v1" },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^REQ-\\d{3}$" },
+          "source": { "type": "string", "minLength": 4, "description": "e.g. ProductBrief §23.4, AGENTS.md §10.2, user decision 2026-12-17" },
+          "description": { "type": "string", "minLength": 10 },
+          "priority": { "type": "string", "enum": ["must", "should", "may"] },
+          "scope": { "type": "string", "enum": ["public", "private", "both"] },
+          "owner": { "type": "string", "minLength": 2 },
+          "implementation_paths": { "type": "array", "items": { "type": "string" } },
+          "dependencies": { "type": "array", "items": { "type": "string" } },
+          "verification_method": { "type": "string", "minLength": 5 },
+          "status": { "type": "string", "enum": ["not_started", "planned", "in_progress", "blocked", "failed", "implemented_unverified", "schema_validated", "integration_tested", "device_tested", "verified", "released", "installed", "deprecated", "unsupported"] },
+          "evidence": { "type": ["string", "null"] },
+          "risks": { "type": ["string", "null"] }
+        },
+        "required": ["id", "source", "description", "priority", "scope", "owner", "verification_method", "status"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["schema", "updated", "requirements"],
+  "additionalProperties": false
+}

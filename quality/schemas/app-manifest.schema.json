@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/app-manifest.schema.json",
+  "title": "APEX Android app manifest",
+  "description": "Implements ProductBrief §15.3. app-factory/manifests/*.json and vault apps/<slug>/app-manifest.json. No signing key material is ever stored in a manifest.",
+  "type": "object",
+  "properties": {
+    "app_slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "display_name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "application_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*){1,6}$" },
+    "version_name": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "version_code": { "type": "integer", "minimum": 1 },
+    "source_path": { "type": "string", "minLength": 2 },
+    "pinned_dependencies": { "type": "array", "items": { "type": "object", "properties": { "name": { "type": "string" }, "version": { "type": "string" } }, "required": ["name", "version"], "additionalProperties": false } },
+    "toolchain": { "type": "object", "properties": { "template": { "type": "string", "enum": ["kotlin-compose", "capacitor", "react-native", "webview-pwa"] }, "agp_version": { "type": ["string", "null"] }, "gradle_version": { "type": ["string", "null"] }, "kotlin_version": { "type": ["string", "null"] }, "compile_sdk": { "type": ["integer", "null"] }, "min_sdk": { "type": ["integer", "null"] }, "target_sdk": { "type": ["integer", "null"] }, "ndk_version": { "type": ["string", "null"] } }, "required": ["template"], "additionalProperties": false },
+    "supported_abis": { "type": "array", "minItems": 1, "items": { "type": "string", "enum": ["arm64-v8a", "armeabi-v7a", "x86_64", "x86"] } },
+    "permissions": { "type": "array", "items": { "type": "object", "properties": { "permission": { "type": "string", "pattern": "^[A-Za-z0-9_.]+$" }, "rationale": { "type": "string", "minLength": 10 } }, "required": ["permission", "rationale"], "additionalProperties": false } },
+    "signing_identity_ref": { "type": "string", "minLength": 3, "description": "Reference (e.g. vault signing key-inventory key id) — never key material." },
+    "build_variants": { "type": "array", "items": { "type": "string", "enum": ["release", "debug"] }, "description": "Release pipeline builds release only." },
+    "test_plan_ref": { "type": "string" },
+    "branding_ref": { "type": "string" },
+    "release_notes_ref": { "type": "string" },
+    "distribution_policy": { "type": "string", "enum": ["github-release-direct-apk", "play-store", "both", "private"] },
+    "sixteen_kb_compliance": { "type": "object", "properties": { "native_libs_present": { "type": "boolean" }, "check_status": { "type": "string", "enum": ["not_applicable", "pending", "passed", "failed"] } }, "required": ["native_libs_present", "check_status"], "additionalProperties": false },
+    "device_verification": { "type": "object", "properties": { "target_device": { "type": "string" }, "install_tested": { "type": "boolean" }, "upgrade_tested": { "type": "boolean" }, "evidence_ref": { "type": ["string", "null"] } }, "required": ["install_tested", "upgrade_tested"], "additionalProperties": false }
+  },
+  "required": ["app_slug", "display_name", "application_id", "version_name", "version_code", "source_path", "toolchain", "supported_abis", "permissions", "signing_identity_ref", "build_variants", "distribution_policy"],
+  "additionalProperties": false
+}

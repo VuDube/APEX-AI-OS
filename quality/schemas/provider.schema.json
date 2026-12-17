@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/provider.schema.json",
+  "title": "APEX BYOK provider record",
+  "description": "Implements ProductBrief §11.1. Production catalogues contain only researched, verifiable values; unknown values stay unknown/null, never guessed. No key material is ever stored in a provider record.",
+  "type": "object",
+  "properties": {
+    "provider_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "display_name": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "api_base_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "protocol": { "type": "string", "enum": ["openai-compatible", "anthropic-messages", "google-generative", "other"] },
+    "models": { "type": "array", "items": { "type": "object", "properties": { "model_id": { "type": "string" }, "context_window": { "type": ["integer", "null"] }, "modalities": { "type": "array", "items": { "type": "string" } }, "verified_at": { "type": ["string", "null"] } }, "required": ["model_id"], "additionalProperties": false } },
+    "authentication": { "type": "string", "enum": ["api-key", "oauth", "none", "unknown"] },
+    "key_storage_rule": { "type": "string", "const": "host-credential-store-or-approved-secret-manager-only" },
+    "free_tier": {
+      "type": "object",
+      "properties": {
+        "status": { "type": "string", "enum": ["free", "freemium", "trial-only", "paid-only", "unknown"] },
+        "limits": { "type": ["string", "null"] },
+        "verified_at": { "type": ["string", "null"] },
+        "source_url": { "type": ["string", "null"], "format": "uri" }
+      },
+      "required": ["status"],
+      "additionalProperties": false
+    },
+    "capabilities": { "type": "array", "items": { "type": "string" } },
+    "regions": { "type": "array", "items": { "type": "string" } },
+    "data_retention_url": { "type": ["string", "null"], "format": "uri" },
+    "terms_url": { "type": ["string", "null"], "format": "uri" },
+    "documentation_url": { "type": ["string", "null"], "format": "uri" },
+    "status": { "type": "string", "enum": ["unverified", "schema_validated", "integration_tested", "verified", "deprecated", "unsupported"] },
+    "last_verified_at": { "type": ["string", "null"] },
+    "verified_by": { "type": ["string", "null"] },
+    "notes": { "type": ["string", "null"], "maxLength": 1000 }
+  },
+  "required": ["provider_id", "display_name", "api_base_url", "protocol", "authentication", "key_storage_rule", "free_tier", "status", "last_verified_at"],
+  "additionalProperties": false
+}

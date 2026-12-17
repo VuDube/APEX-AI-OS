@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vudube.github.io/APEX-AI-OS/schemas/connector-registry.schema.json",
+  "title": "APEX connector registry document",
+  "description": "Non-MCP integrations (APIs, CLIs, services) with the same evidence discipline as MCP entries.",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "connector/registry.schema.json#v1"
+    },
+    "generator_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "description": {
+            "type": "string",
+            "minLength": 10
+          },
+          "category": {
+            "type": "string",
+            "minLength": 3
+          },
+          "interface": {
+            "type": "string",
+            "enum": [
+              "rest-api",
+              "cli",
+              "sdk",
+              "web-ui",
+              "android-intent"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "version_or_commit": {
+            "type": "string",
+            "minLength": 4
+          },
+          "license": {
+            "type": "string",
+            "minLength": 3
+          },
+          "authentication": {
+            "type": "string",
+            "minLength": 3
+          },
+          "risk_tier": {
+            "type": "string",
+            "enum": [
+              "T0",
+              "T1",
+              "T2",
+              "T3",
+              "T4"
+            ]
+          },
+          "supported_hosts": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "health_check": {
+            "type": "string",
+            "minLength": 10
+          },
+          "known_limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "not_assessed",
+              "planned",
+              "implemented",
+              "schema_validated",
+              "integration_tested",
+              "deprecated",
+              "unsupported"
+            ]
+          },
+          "last_verified_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "description",
+          "category",
+          "interface",
+          "source_url",
+          "version_or_commit",
+          "license",
+          "authentication",
+          "risk_tier",
+          "supported_hosts",
+          "health_check",
+          "status",
+          "last_verified_at"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "admission_note": {
+      "type": "string",
+      "maxLength": 1500
+    }
+  },
+  "required": [
+    "schema",
+    "generator_version",
+    "entries"
+  ],
+  "additionalProperties": false
+}
