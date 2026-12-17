@@ -1,0 +1,108 @@
+{
+  "schema": "catalog/workflows.schema.json#v1",
+  "generator_version": "1.0.0",
+  "repo_commit": "uncommitted",
+  "counts": {
+    "items": 7
+  },
+  "items": [
+    {
+      "id": "android-app-factory",
+      "kind": "workflow",
+      "title": "Android App Factory",
+      "description": "an approved app manifest exists and a release build is requested",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/android-app-factory.md",
+      "content_sha256": "23d127d5a4beeb367d0ae6965b06e7a180b8702ffc5693799357c6c0f6246e6a"
+    },
+    {
+      "id": "new-project-bootstrap",
+      "kind": "workflow",
+      "title": "New Project Bootstrap",
+      "description": "owner requests a new project, app or capability be initialised from a requirements baseline",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/new-project-bootstrap.md",
+      "content_sha256": "f528d23dbff3175b36374a132708f4b4d5781a1b1227b111ab9647f39258d9d7"
+    },
+    {
+      "id": "release-and-rollback",
+      "kind": "workflow",
+      "title": "Release And Rollback",
+      "description": "a release candidate is ready and publication is requested",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/release-and-rollback.md",
+      "content_sha256": "3a99414b6a42b136e3f06d95c29deffb0f8919c62aca04e2b08f465ed97b07a3"
+    },
+    {
+      "id": "repository-forensic-audit",
+      "kind": "workflow",
+      "title": "Repository Forensic Audit",
+      "description": "repository or upstream source needs evidence-based inspection before use, import or trust decisions",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/repository-forensic-audit.md",
+      "content_sha256": "a86c5c4d8e633704eb83073e8565a3d75b022bb64d87aa9e68a54f470d58fb5e"
+    },
+    {
+      "id": "security-audit-and-hardening",
+      "kind": "workflow",
+      "title": "Security Audit And Hardening",
+      "description": "scheduled security review, security-sensitive change landed, or audit request",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/security-audit-and-hardening.md",
+      "content_sha256": "5efa62880564172ce0b29f9113efcfc53e20fbb9613f193e01ef14d2a4907185"
+    },
+    {
+      "id": "skill-generation-and-publication",
+      "kind": "workflow",
+      "title": "Skill Generation And Publication",
+      "description": "a new capability is requested or an existing skill needs re-versioning",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/skill-generation-and-publication.md",
+      "content_sha256": "e1659f676f662c2a8c94012560af39461ab0848f22a1fbf8bd10e34524e56b0d"
+    },
+    {
+      "id": "upstream-update-review",
+      "kind": "workflow",
+      "title": "Upstream Update Review",
+      "description": "scheduled upstream check detects drift, or an upstream release/commit change is reported",
+      "version": "1.0.0",
+      "category": "bounded-procedures",
+      "license": "CC-BY-4.0",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": "workflows/upstream-update-review.md",
+      "content_sha256": "00324739dd1330e345032aa68e43d1077403c9659cbdb7b7cbd80bdecab1b231"
+    }
+  ]
+}
