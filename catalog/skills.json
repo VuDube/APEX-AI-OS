@@ -1,0 +1,94 @@
+{
+  "schema": "catalog/skills.schema.json#v1",
+  "generator_version": "1.0.0",
+  "repo_commit": "uncommitted",
+  "counts": {
+    "items": 6
+  },
+  "items": [
+    {
+      "id": "android-release-verification",
+      "kind": "skill",
+      "title": "Android Release Verification",
+      "description": "Verifies an Android release end to end - manifest, build provenance, debuggable state, ABI packaging, signature identity, checksums, release assets and device evidence - using only recorded facts, and fails the verification when any mandatory gate lacks evidence. Use before publishing or trusting an Android APK release.",
+      "version": "1.0.0",
+      "category": "android-and-cross-platform-mobile-engineering",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T1",
+      "status": "schema_validated",
+      "path": ".agents/skills/android-release-verification/SKILL.md",
+      "content_sha256": "076fa869f7186b4ae3e4195ff9a54c93beabc063f75f2e63dc8dc851e2b7a027"
+    },
+    {
+      "id": "code-review-test-planning",
+      "kind": "skill",
+      "title": "Code Review Test Planning",
+      "description": "Reviews a change set for correctness, security, policy compliance and test coverage, and produces the test plan proving the change's acceptance criteria - distinguishing what tests prove from what they cannot. Use when reviewing a diff, PR, or a newly implemented feature before it is declared done.",
+      "version": "1.0.0",
+      "category": "software-engineering-and-architecture",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": ".agents/skills/code-review-test-planning/SKILL.md",
+      "content_sha256": "89fd504908b23cc16a1b0fc7a1e1e3a22336feccacc31e6febeff4806e7d3d2a"
+    },
+    {
+      "id": "product-discovery-requirements",
+      "kind": "skill",
+      "title": "Product Discovery Requirements",
+      "description": "Clarifies a product idea into a verified, testable requirements set with explicit scope boundaries, open decisions and acceptance criteria for a non-technical owner. Use when the user describes a product, app, platform or capability in loose terms and an implementation-ready requirements baseline is needed.",
+      "version": "1.0.0",
+      "category": "product-strategy-and-research",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": ".agents/skills/product-discovery-requirements/SKILL.md",
+      "content_sha256": "f2fe0a9b62ad179e5a6dda8db2d5918e37bd9edb8fa49cdd1a4e55ba7eea1a71"
+    },
+    {
+      "id": "repository-forensic-audit",
+      "kind": "skill",
+      "title": "Repository Forensic Audit",
+      "description": "Performs a structured, evidence-based audit of a repository's actual state - identity, commits, tree, manifests, licences, workflows, secrets-exposure risk and stale claims - producing a truthful findings register. Use before importing upstream content, before editing an unfamiliar codebase, or when verifying what a repository really contains.",
+      "version": "1.0.0",
+      "category": "software-engineering-and-architecture",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T1",
+      "status": "schema_validated",
+      "path": ".agents/skills/repository-forensic-audit/SKILL.md",
+      "content_sha256": "5e9554d6e51ce4a93fcd45158ecce9d16e1a6c7aff0b3d49a06343c25a5e5896"
+    },
+    {
+      "id": "skill-validation-provenance",
+      "kind": "skill",
+      "title": "Skill Validation Provenance",
+      "description": "Validates an Agent Skills bundle against the current specification and APEX quality gates - frontmatter, naming, contract sections, local references, script safety, provenance and licence - and prepares the evidence needed before publication. Use when authoring, reviewing, importing or re-versioning a skill.",
+      "version": "1.0.0",
+      "category": "mcp-apis-tools-and-integrations",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T1",
+      "status": "schema_validated",
+      "path": ".agents/skills/skill-validation-provenance/SKILL.md",
+      "content_sha256": "bf8ec6abc748cf22d47ad8f76e23d01210dd86b0d2456a7437567c1eda278ec7"
+    },
+    {
+      "id": "software-implementation-planning",
+      "kind": "skill",
+      "title": "Software Implementation Planning",
+      "description": "Converts a requirements baseline into a dependency-aware implementation plan with file-level change sets, verification steps, risk register and approval checkpoints, bounded to the smallest complete change set. Use when requirements are settled and code changes are being planned - before writing implementation code.",
+      "version": "1.0.0",
+      "category": "software-engineering-and-architecture",
+      "license": "MIT",
+      "provenance": "original",
+      "risk_tier": "T0",
+      "status": "schema_validated",
+      "path": ".agents/skills/software-implementation-planning/SKILL.md",
+      "content_sha256": "71af57ef1c28f683d3b46caa0f1290b8ee0f11145812f987936e9056cb8a82db"
+    }
+  ]
+}
