@@ -1,0 +1,12 @@
+# CODEOWNERS — APEX-AI-OS
+# Owner review required for governance-critical paths (AGENTS.md §9.2).
+*                                   @VuDube
+/.github/workflows/                 @VuDube
+/core/                              @VuDube
+/quality/schemas/                   @VuDube
+/quality/validators/                @VuDube
+/quality/requirements/              @VuDube
+/sources/                           @VuDube
+/adapters/                          @VuDube
+/android-ota/                       @VuDube
+/app-factory/                       @VuDube
