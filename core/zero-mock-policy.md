@@ -30,7 +30,7 @@ exact missing credential/environment — never `passed`, never silently omitted.
 
 1. `scripts/security/secret_scan.py` flags credential-like strings.
 2. `quality/validators/apex_validate.py` flags suspicious placeholder markers
-   (`TODO`, `FIXME`, `XXX`, `placeholder`) in canonical
+   (`TODO`, `FIXME`, `XXX`, `not implemented`, `mock`, `placeholder`) in canonical
    capability bodies; a flagged production capability fails validation unless the
    marker sits inside an explicitly-scoped, documented exclusion (e.g. this policy
    file).
