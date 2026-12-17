@@ -1,0 +1,86 @@
+{
+  "schema": "catalog/compatibility.schema.json#v1",
+  "generator_version": "1.0.0",
+  "repo_commit": "uncommitted",
+  "note": "Host-level matrix. Every capability inherits these tier/status values until an adapter records a tested per-capability override.",
+  "counts": {
+    "hosts": 15
+  },
+  "items": [
+    {
+      "host": "antigravity-android",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    },
+    {
+      "host": "agora",
+      "tier": "D_reference_only",
+      "status": "not_assessed"
+    },
+    {
+      "host": "dsh",
+      "tier": "D_reference_only",
+      "status": "not_assessed"
+    },
+    {
+      "host": "antigravity",
+      "tier": "B_rich_supported",
+      "status": "not_assessed"
+    },
+    {
+      "host": "claude-code",
+      "tier": "B_rich_supported",
+      "status": "not_assessed"
+    },
+    {
+      "host": "codex",
+      "tier": "B_rich_supported",
+      "status": "not_assessed"
+    },
+    {
+      "host": "opencode",
+      "tier": "B_rich_supported",
+      "status": "not_assessed"
+    },
+    {
+      "host": "kilo-code",
+      "tier": "D_reference_only",
+      "status": "not_assessed"
+    },
+    {
+      "host": "gemini-cli",
+      "tier": "B_rich_supported",
+      "status": "not_assessed"
+    },
+    {
+      "host": "mistral-vibe",
+      "tier": "D_reference_only",
+      "status": "not_assessed"
+    },
+    {
+      "host": "manus",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    },
+    {
+      "host": "chatgpt",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    },
+    {
+      "host": "gemini-web",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    },
+    {
+      "host": "ai-studio",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    },
+    {
+      "host": "zai",
+      "tier": "C_prompt_or_api_assisted",
+      "status": "not_assessed"
+    }
+  ]
+}
