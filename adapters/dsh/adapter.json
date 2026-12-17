@@ -1,0 +1,35 @@
+{
+  "host_id": "dsh",
+  "display_name": "DSH Mobile (Deepseek Harness Local Android)",
+  "vendor": "Soodok (independent)",
+  "tier": "D_reference_only",
+  "status": "not_assessed",
+  "strategy": "Supported extension manifests and device tool integrations per the app's own documentation; runtime distinguished from model inference (Local does not imply bundled LLM).",
+  "required_proof": "Exact app version extension manifest validation and Android sandbox/process-lifecycle test",
+  "supported_features": [
+    "prompt-import"
+  ],
+  "unsupported_features": [
+    "plugins",
+    "commands",
+    "hooks",
+    "mcp"
+  ],
+  "pinned_upstream_refs": [
+    {
+      "kind": "repository",
+      "url": "https://github.com/Soodok/Deepseek-Harness-Local-Android",
+      "ref": "72c35deb6c40785d3484aa781ce87753331678f7",
+      "verified_at": "2026-12-16"
+    }
+  ],
+  "license_notes": "MIT (repository code, verified at pinned commit); standalone runtime referenced as AGPL-3.0 separately by upstream.",
+  "known_issues": [
+    "Extension schema and tool permission tiers not yet inspected at pinned release"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

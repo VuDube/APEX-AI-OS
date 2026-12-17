@@ -1,0 +1,12 @@
+{
+  "schema": "provider/catalog.schema.json#v1",
+  "generator_version": "1.0.0",
+  "byok_policy": {
+    "model": "bring-your-own-key",
+    "key_storage_rule": "host-credential-store-or-approved-secret-manager-only",
+    "router_in_v1": false,
+    "router_decision_ref": "docs/architecture/decisions/ADR-0003-byok-only-v1.md"
+  },
+  "providers": [],
+  "admission_note": "Entries are admitted only with human-verified records produced via tools/provider-verifier and the provider's own terms. Unknown values stay unknown/null. Zero entries is the honest state at foundation release; free-tier claims without verification dates are prohibited."
+}

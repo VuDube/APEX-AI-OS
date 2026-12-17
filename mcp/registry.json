@@ -1,0 +1,6 @@
+{
+  "schema": "mcp/registry.schema.json#v1",
+  "generator_version": "1.0.0",
+  "entries": [],
+  "admission_note": "A registry entry is NOT a running server. Entries are admitted only after: repository audit at a pinned commit (repository-forensic-audit workflow), licence compatibility check, health-check procedure that actually calls the target, and recorded verification. Community servers are not enabled by default (core/security-policy.md S4). Zero entries is the honest foundation state."
+}

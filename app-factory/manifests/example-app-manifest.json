@@ -1,0 +1,35 @@
+{
+  "$comment": "EXAMPLE manifest - demonstrates every required field of quality/schemas/app-manifest.schema.json. This is NOT a registered app; registering it would require owner approval and a real source project. Values are illustrative and must be replaced per app.",
+  "app_slug": "example-apex-companion",
+  "display_name": "APEX Companion (Example)",
+  "application_id": "io.apexaios.example.companion",
+  "version_name": "0.1.0",
+  "version_code": 1,
+  "source_path": "apps/example-apex-companion/source",
+  "pinned_dependencies": [
+    { "name": "androidx.compose.bom", "version": "2024.09.03-EXAMPLE" },
+    { "name": "kotlin", "version": "2.0.21-EXAMPLE" }
+  ],
+  "toolchain": {
+    "template": "kotlin-compose",
+    "agp_version": "8.7.3-EXAMPLE",
+    "gradle_version": "8.9-EXAMPLE",
+    "kotlin_version": "2.0.21-EXAMPLE",
+    "compile_sdk": 35,
+    "min_sdk": 26,
+    "target_sdk": 35,
+    "ndk_version": null
+  },
+  "supported_abis": ["arm64-v8a"],
+  "permissions": [
+    { "permission": "android.permission.INTERNET", "rationale": "Fetch the public catalogue JSON from GitHub Pages for browsing capabilities." }
+  ],
+  "signing_identity_ref": "vault:signing/key-inventory.json#NOT-PROVISIONED",
+  "build_variants": ["release"],
+  "test_plan_ref": "apps/example-apex-companion/tests/plan.md",
+  "branding_ref": "apps/example-apex-companion/assets/",
+  "release_notes_ref": "apps/example-apex-companion/release-notes/",
+  "distribution_policy": "github-release-direct-apk",
+  "sixteen_kb_compliance": { "native_libs_present": false, "check_status": "not_applicable" },
+  "device_verification": { "target_device": "Redmi 15C (variant pending_discovery)", "install_tested": false, "upgrade_tested": false, "evidence_ref": null }
+}

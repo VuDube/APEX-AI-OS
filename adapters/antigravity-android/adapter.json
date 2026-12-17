@@ -1,0 +1,43 @@
+{
+  "host_id": "antigravity-android",
+  "display_name": "Yhoanes Antigravity for Android",
+  "vendor": "Yhoanes (independent)",
+  "tier": "C_prompt_or_api_assisted",
+  "status": "not_assessed",
+  "strategy": "Versioned OTA catalog.json integration for ARM64/Bionic packages; skill bundles distributed as OTA-compatible packages only after exact schema validation against the pinned app version. Prompt-level import available meanwhile.",
+  "required_proof": "Exact catalog.json schema validation, SHA-256 from actual package bytes, install/enable/update/uninstall test on pinned app version",
+  "supported_features": [
+    "prompt-import"
+  ],
+  "unsupported_features": [
+    "plugins",
+    "commands",
+    "hooks",
+    "agents",
+    "mcp"
+  ],
+  "pinned_upstream_refs": [
+    {
+      "kind": "repository",
+      "url": "https://github.com/Yhoanes/antigravity-android",
+      "ref": "50c056cd902f93189922c1949707e81ab8ee1b2b",
+      "verified_at": "2026-12-16"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/Yhoanes/antigravity-android-plugins",
+      "ref": "382582eb563e507ae4230b248158e965b8c10fa9",
+      "verified_at": "2026-12-16"
+    }
+  ],
+  "license_notes": "Upstream app has mixed/upstream restrictions (see pinned NOTICE); plugins repo has no root LICENSE at pinned commit - treated as all-rights-reserved pending audit. We redistribute nothing from upstream.",
+  "known_issues": [
+    "OTA package schema DRAFT until validated against pinned app version (android-ota/schemas/)",
+    "No package published by APEX yet; no install test run"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

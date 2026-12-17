@@ -1,0 +1,28 @@
+{
+  "host_id": "manus",
+  "display_name": "Manus",
+  "vendor": "Monica/Manus",
+  "tier": "C_prompt_or_api_assisted",
+  "status": "not_assessed",
+  "strategy": "Individual importable skill folders if the current import workflow supports it; otherwise prompt-pack guidance only.",
+  "required_proof": "Current Manus docs verification + import test",
+  "supported_features": [
+    "prompt-import"
+  ],
+  "unsupported_features": [
+    "plugins",
+    "commands",
+    "hooks",
+    "mcp"
+  ],
+  "pinned_upstream_refs": [],
+  "license_notes": "Web surface; APEX distributes only its own skill content.",
+  "known_issues": [
+    "Import workflow availability unconfirmed"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

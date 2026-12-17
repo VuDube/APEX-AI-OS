@@ -1,0 +1,28 @@
+{
+  "host_id": "opencode",
+  "display_name": "OpenCode",
+  "vendor": "OpenCode project",
+  "tier": "B_rich_supported",
+  "status": "not_assessed",
+  "strategy": "Agent Skills bundles under documented .agents/skills discovery paths; agents/tools per current OpenCode docs.",
+  "required_proof": "Current docs verification + install test",
+  "supported_features": [
+    "skills",
+    "prompt-import"
+  ],
+  "unsupported_features": [],
+  "pinned_upstream_refs": [
+    {
+      "kind": "documentation",
+      "url": "https://opencode.ai/docs/skills",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "license_notes": "APEX distributes only its own skill content.",
+  "known_issues": [],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

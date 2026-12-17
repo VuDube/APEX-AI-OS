@@ -1,0 +1,88 @@
+/* APEX-AI-OS marketplace — mobile-first, system fonts, no external requests. */
+:root {
+  --bg: #0e1116;
+  --panel: #161b22;
+  --panel-2: #1c2230;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --accent: #4c8dff;
+  --ok: #3fb950;
+  --warn: #d29922;
+  --line: #262d38;
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 60rem; margin: 0 auto; padding: 1rem; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+
+.site-header { border-bottom: 1px solid var(--line); background: var(--panel); }
+.site-header h1 { margin: 0.6rem 0 0.2rem; font-size: 1.45rem; letter-spacing: 0.2px; }
+.tagline { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.92rem; }
+
+#controls { margin: 1.1rem 0 0.6rem; }
+.search-label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 0.25rem; }
+#q {
+  width: 100%; padding: 0.65rem 0.8rem; font-size: 1rem;
+  background: var(--panel); color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.filters { display: flex; gap: 0.6rem; margin-top: 0.6rem; flex-wrap: wrap; }
+.filters label { font-size: 0.85rem; color: var(--muted); align-self: center; }
+.filters select {
+  padding: 0.45rem 0.5rem; background: var(--panel); color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius); font-size: 0.95rem;
+}
+.updated { font-size: 0.8rem; margin: 0.5rem 0 0; }
+
+.status { padding: 0.8rem; background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); color: var(--muted); margin: 0.6rem 0; }
+.status.error { color: #f85149; border-color: #f85149; }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 0.7rem; margin: 0.7rem 0; }
+@media (min-width: 48rem) { .cards { grid-template-columns: 1fr 1fr; } }
+
+.card {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 0.9rem 1rem;
+}
+.card h3 { margin: 0 0 0.3rem; font-size: 1.02rem; }
+.card h3 .kind { font-size: 0.7rem; color: var(--accent); border: 1px solid var(--accent);
+  border-radius: 999px; padding: 0.05rem 0.5rem; vertical-align: middle; margin-left: 0.4rem; }
+.card p { margin: 0.25rem 0 0.5rem; font-size: 0.92rem; color: var(--muted); }
+.meta { font-size: 0.8rem; color: var(--muted); }
+.meta code { background: var(--panel-2); padding: 0.05rem 0.3rem; border-radius: 5px; }
+.badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.5rem; }
+.badge { font-size: 0.72rem; padding: 0.14rem 0.5rem; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--text); background: var(--panel-2); }
+.badge.ok { color: var(--ok); border-color: var(--ok); }
+.badge.warn { color: var(--warn); border-color: var(--warn); }
+details.hosts { margin-top: 0.5rem; }
+details.hosts summary { cursor: pointer; font-size: 0.85rem; color: var(--accent); }
+details.hosts table { width: 100%; font-size: 0.8rem; border-collapse: collapse; margin-top: 0.4rem; }
+details.hosts td, details.hosts th { text-align: left; padding: 0.2rem 0.4rem; border-bottom: 1px solid var(--line); }
+
+.empty { text-align: center; padding: 2rem 1rem; color: var(--muted); }
+.empty button, #clear {
+  margin-top: 0.6rem; padding: 0.5rem 1rem; font-size: 0.9rem;
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--line);
+  border-radius: var(--radius); cursor: pointer;
+}
+.empty button:hover, #clear:hover { border-color: var(--accent); }
+
+.honesty { margin-top: 2rem; padding: 1rem; background: var(--panel);
+  border: 1px solid var(--line); border-radius: var(--radius); }
+.honesty h2 { margin-top: 0; font-size: 1.05rem; }
+.honesty p { font-size: 0.9rem; color: var(--muted); }
+
+.site-footer { margin-top: 2rem; border-top: 1px solid var(--line); padding: 1rem 0 2rem; }
+.site-footer p { font-size: 0.8rem; color: var(--muted); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

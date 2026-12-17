@@ -1,0 +1,33 @@
+{
+  "host_id": "mistral-vibe",
+  "display_name": "Mistral Vibe CLI",
+  "vendor": "Mistral AI",
+  "tier": "D_reference_only",
+  "status": "not_assessed",
+  "strategy": "Skills and Agent Plugins format where supported by current docs; plugin feature documented as experimental and version-sensitive.",
+  "required_proof": "Current docs verification + version-pinned install test",
+  "supported_features": [
+    "prompt-import"
+  ],
+  "unsupported_features": [
+    "plugins",
+    "commands",
+    "hooks"
+  ],
+  "pinned_upstream_refs": [
+    {
+      "kind": "documentation",
+      "url": "https://docs.mistral.ai/vibe/code/cli/plugins",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "license_notes": "APEX distributes only its own skill content.",
+  "known_issues": [
+    "Experimental plugin feature may change without notice"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

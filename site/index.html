@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>APEX-AI-OS — Capability Marketplace</title>
+<meta name="description" content="Static marketplace for APEX-AI-OS capabilities. Serves the generated catalogue only; installs happen in your host, never here.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>APEX-AI-OS <span class="muted">Marketplace</span></h1>
+    <p class="tagline">One governed source of AI capabilities. Static, key-free, no tracking —
+       installation happens in your host, not on this page.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="controls" aria-label="Search and filters">
+    <label class="search-label" for="q">Search capabilities</label>
+    <input id="q" type="search" placeholder="Search by name, task or description…" autocomplete="off">
+    <div class="filters" role="group" aria-label="Filters">
+      <label for="f-kind">Type</label>
+      <select id="f-kind">
+        <option value="">All types</option>
+        <option value="skill">Skills</option>
+        <option value="agent">Agents</option>
+        <option value="workflow">Workflows</option>
+      </select>
+      <label for="f-host">Host</label>
+      <select id="f-host">
+        <option value="">All hosts</option>
+      </select>
+    </div>
+    <p id="updated" class="updated muted"></p>
+  </section>
+
+  <section id="results" aria-live="polite" aria-label="Capabilities">
+    <div id="status" class="status" role="status">Loading catalogue…</div>
+    <div id="cards" class="cards"></div>
+    <div id="empty" class="empty" hidden>
+      <p>No capabilities match your filters.</p>
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="honesty" aria-label="Status honesty">
+    <h2>Reading the status labels</h2>
+    <p><strong>schema_validated</strong> — structure passes validation. It does <em>not</em> mean a host was tested.</p>
+    <p><strong>not_assessed</strong> — this host has not been tested with this capability yet. Copy-paste guidance is provided, but treat compatibility as unverified.</p>
+    <p>This page never shows “Installed”. Installation is confirmed inside your host, by your host.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Generated from the repository catalogue — see
+      <a href="https://github.com/VuDube/APEX-AI-OS">github.com/VuDube/APEX-AI-OS</a>.
+      Static page: no cookies, no analytics, no keys accepted.</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

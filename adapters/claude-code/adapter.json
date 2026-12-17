@@ -1,0 +1,31 @@
+{
+  "host_id": "claude-code",
+  "display_name": "Claude Code",
+  "vendor": "Anthropic",
+  "tier": "B_rich_supported",
+  "status": "not_assessed",
+  "strategy": "Agent Skills format bundles into documented skill locations; plugin/marketplace formats and MCP per current Claude Code documentation.",
+  "required_proof": "Current docs verification + isolated install/use test",
+  "supported_features": [
+    "skills",
+    "mcp",
+    "prompt-import"
+  ],
+  "unsupported_features": [],
+  "pinned_upstream_refs": [
+    {
+      "kind": "documentation",
+      "url": "https://code.claude.com/docs/en/overview",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "license_notes": "Host proprietary; APEX distributes only its own skill content.",
+  "known_issues": [
+    "Skill discovery path not yet confirmed from current docs"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

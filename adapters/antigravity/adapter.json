@@ -1,0 +1,30 @@
+{
+  "host_id": "antigravity",
+  "display_name": "Google Antigravity (desktop)",
+  "vendor": "Google",
+  "tier": "B_rich_supported",
+  "status": "not_assessed",
+  "strategy": "Agent Skills format bundles into documented skill paths; rules/agents/MCP per current official documentation; no invented paths.",
+  "required_proof": "Current official docs verification + live install test at pinned editor version",
+  "supported_features": [
+    "skills",
+    "prompt-import"
+  ],
+  "unsupported_features": [],
+  "pinned_upstream_refs": [
+    {
+      "kind": "documentation",
+      "url": "https://antigravity.google/docs/skills",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "license_notes": "Host is third-party software; APEX distributes skill files only, and its own content only.",
+  "known_issues": [
+    "Skill discovery path not yet confirmed from current docs"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

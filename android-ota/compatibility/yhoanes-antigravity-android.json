@@ -1,0 +1,32 @@
+{
+  "host": "yhoanes-antigravity-android",
+  "record_type": "compatibility-observation",
+  "updated": "2026-12-17",
+  "status": "not_assessed",
+  "pinned_refs": {
+    "app_repository": "https://github.com/Yhoanes/antigravity-android",
+    "app_commit": "50c056cd902f93189922c1949707e81ab8ee1b2b",
+    "app_version_observed": "2.41.1 (upstream core, Workbench UI, plugins portal) — observed in commit message 2026-12-15",
+    "plugins_repository": "https://github.com/Yhoanes/antigravity-android-plugins",
+    "plugins_commit": "382582eb563e507ae4230b248158e965b8c10fa9"
+  },
+  "catalog_endpoint": "https://raw.githubusercontent.com/Yhoanes/antigravity-android-plugins/main/catalog.json",
+  "catalog_merge_claim": "App v2.31.1+ merges catalog.json into Customizations -> Marketplace (README at pinned commit)",
+  "device_context": {
+    "target": "Xiaomi Redmi 15C, 4 GB RAM",
+    "exact_variant": "pending_discovery",
+    "discovery_doc": "docs/android/redmi-15c-device-discovery.md"
+  },
+  "tested_features": [],
+  "untested_features": ["catalog.json schema conformance", "package archive handling", "checksum verification", "install", "enable", "update", "uninstall"],
+  "evidence": {
+    "method": "README and tree inspection via GitHub API at pinned commits",
+    "limitation": "No device session run; no package published; catalog.json fetched-not-parsed (size 162,102 bytes at pinned commit)"
+  },
+  "licence_posture": "App: mixed/upstream restrictions pending full review; plugins repo: no root LICENSE (all-rights-reserved pending audit); APEX redistributes nothing from upstream",
+  "next_required_actions": [
+    "device discovery session to record exact variant and installed app versions",
+    "parse pinned catalog.json to validate/refine ota-catalog-entry.schema.json",
+    "author first APEX-original OTA package candidate only after schema validation and owner approval"
+  ]
+}

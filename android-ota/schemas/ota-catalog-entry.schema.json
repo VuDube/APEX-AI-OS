@@ -1,0 +1,27 @@
+{
+  "$schema": "../../quality/schemas/upstream-source.schema.json",
+  "schema_status": "DRAFT - NOT VALIDATED against the pinned catalog.json with the target app version",
+  "title": "Yhoanes Antigravity Android OTA package entry (modelled from pinned-README documentation)",
+  "type": "object",
+  "properties": {
+    "catalog_id": { "type": "string", "description": "Plugin catalogue ID, e.g. antigravity-plugins-official/plugin/<slug> (format observed in README table at pinned commit)" },
+    "name": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "package_url": { "type": "string", "format": "uri" },
+    "package_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "MUST be computed from the actual package bytes" },
+    "package_size_bytes": { "type": "integer", "minimum": 1 },
+    "architecture": { "type": "string", "const": "arm64-bionic", "description": "ARM64/Bionic per observed catalogue positioning" },
+    "min_app_version": { "type": "string", "description": "Minimum host app version this package supports (observed catalogue: app v2.31.1+ merges catalog.json)" },
+    "category": { "type": "string" },
+    "description": { "type": "string" },
+    "capabilities_summary": { "type": "string" },
+    "install_behavior": { "type": "string", "description": "Observed host behaviour: extract, normalize $HOME/$PREFIX paths, set exec permissions, enable plugin" },
+    "apex_provenance_ref": { "type": "string", "description": "sources/provenance/ record for the packaged content" },
+    "apex_licence": { "type": "string" },
+    "validation_status": { "type": "string", "enum": ["draft", "schema_validated", "hash_verified", "install_tested", "device_tested"] },
+    "tested_app_version": { "type": ["string", "null"] },
+    "tested_device": { "type": ["string", "null"] },
+    "last_verified_at": { "type": ["string", "null"] }
+  },
+  "required": ["catalog_id", "name", "version", "package_url", "package_sha256", "architecture", "min_app_version", "apex_provenance_ref", "apex_licence", "validation_status"]
+}

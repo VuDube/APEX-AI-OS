@@ -1,0 +1,26 @@
+{
+  "host_id": "zai",
+  "display_name": "z.ai",
+  "vendor": "Z.ai",
+  "tier": "C_prompt_or_api_assisted",
+  "status": "not_assessed",
+  "strategy": "Prompt/context/API integration only where documented by the current service docs.",
+  "required_proof": "Current service docs + test",
+  "supported_features": [
+    "prompt-import"
+  ],
+  "unsupported_features": [
+    "plugins",
+    "commands",
+    "hooks",
+    "mcp"
+  ],
+  "pinned_upstream_refs": [],
+  "license_notes": "Host proprietary; APEX distributes only its own content.",
+  "known_issues": [],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

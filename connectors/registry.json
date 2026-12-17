@@ -1,0 +1,6 @@
+{
+  "schema": "connector/registry.schema.json#v1",
+  "generator_version": "1.0.0",
+  "entries": [],
+  "admission_note": "Non-MCP integrations (REST APIs, CLIs, SDKs) follow the same evidence discipline as MCP entries: audited source, licence compatibility, real health check, recorded verification. Zero entries at foundation release."
+}

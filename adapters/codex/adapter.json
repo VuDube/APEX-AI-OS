@@ -1,0 +1,30 @@
+{
+  "host_id": "codex",
+  "display_name": "OpenAI Codex",
+  "vendor": "OpenAI",
+  "tier": "B_rich_supported",
+  "status": "not_assessed",
+  "strategy": "Agent Skills and portable plugin package format per current OpenAI plugin documentation.",
+  "required_proof": "Current docs verification + actual install/use test",
+  "supported_features": [
+    "skills",
+    "prompt-import"
+  ],
+  "unsupported_features": [],
+  "pinned_upstream_refs": [
+    {
+      "kind": "documentation",
+      "url": "https://developers.openai.com/plugins/build/plugins",
+      "verified_at": "2026-12-17"
+    }
+  ],
+  "license_notes": "Host proprietary; APEX distributes only its own skill content.",
+  "known_issues": [
+    "Plugin package format version sensitivity to be confirmed"
+  ],
+  "skill_discovery_paths": [],
+  "install_guide": "See generated bundle INSTALL.md (tools/adapter-compiler); path unconfirmed until skill_discovery_paths is filled from current official docs.",
+  "adapter_version": "1.0.0",
+  "last_updated": "2026-12-17",
+  "test_evidence": []
+}

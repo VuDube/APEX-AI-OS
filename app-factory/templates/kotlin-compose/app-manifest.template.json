@@ -1,0 +1,30 @@
+{
+  "$comment": "Template manifest for the kotlin-compose first template (ADR-0004). Replace every TEMPLATE marker when instantiating. Never store signing key material here - signing_identity_ref points at the vault key inventory.",
+  "app_slug": "TEMPLATE_APP_SLUG",
+  "display_name": "TEMPLATE_DISPLAY_NAME",
+  "application_id": "io.apexaios.TEMPLATE_APP_SLUG",
+  "version_name": "0.1.0",
+  "version_code": 1,
+  "source_path": "apps/TEMPLATE_APP_SLUG/source",
+  "pinned_dependencies": [],
+  "toolchain": {
+    "template": "kotlin-compose",
+    "agp_version": "TEMPLATE_AGP_PIN",
+    "gradle_version": "TEMPLATE_GRADLE_PIN",
+    "kotlin_version": "TEMPLATE_KOTLIN_PIN",
+    "compile_sdk": null,
+    "min_sdk": null,
+    "target_sdk": null,
+    "ndk_version": null
+  },
+  "supported_abis": ["arm64-v8a"],
+  "permissions": [],
+  "signing_identity_ref": "vault:signing/key-inventory.json#NOT-PROVISIONED",
+  "build_variants": ["release"],
+  "test_plan_ref": "apps/TEMPLATE_APP_SLUG/tests/plan.md",
+  "branding_ref": "apps/TEMPLATE_APP_SLUG/assets/",
+  "release_notes_ref": "apps/TEMPLATE_APP_SLUG/release-notes/",
+  "distribution_policy": "github-release-direct-apk",
+  "sixteen_kb_compliance": { "native_libs_present": false, "check_status": "not_applicable" },
+  "device_verification": { "install_tested": false, "upgrade_tested": false, "evidence_ref": null }
+}
