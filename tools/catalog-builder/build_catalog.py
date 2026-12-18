@@ -231,7 +231,7 @@ def build(repo: Path) -> dict[str, Any]:
     input_files = sorted(
         p for p in repo.rglob("*")
         if p.is_file()
-        and not any(part in {".git", "build", "__pycache__", "node_modules"} for part in p.parts)
+        and not any(part in {".git", ".github", "build", "__pycache__", "node_modules"} for part in p.parts)
         and not ("catalog" in p.parts and p.suffix == ".json")
         and (".agents" in p.parts or "agents" in p.parts and "roles" in p.parts
              or "workflows" in p.parts or "adapters" in p.parts
