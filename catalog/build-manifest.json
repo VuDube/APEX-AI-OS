@@ -52,30 +52,6 @@
       "sha256": "7745d698a183500f83516976581ac71ba0822d58cb673c34a5892b93b75dd457"
     },
     {
-      "path": ".github/workflows/build-adapters.yml",
-      "sha256": "dea4f6df0cdab3d18b62c018d794d6c32ec207291f87bf8dbc149bc3643a0ccc"
-    },
-    {
-      "path": ".github/workflows/build-catalog.yml",
-      "sha256": "ecd85ea5c690144f0a50a361b4508df6bbf1ef58ba3b819ab0fcf49cda4f5561"
-    },
-    {
-      "path": ".github/workflows/deploy-pages.yml",
-      "sha256": "e46713fc143a0dbcc6b3b4a241e234ad710bcb19485d55ed5f6337aa453ea944"
-    },
-    {
-      "path": ".github/workflows/security.yml",
-      "sha256": "10cb2051ab6ef349fb159a4a6c51efa5c00aa4ab7ce742bd7f57fd01e9d8187e"
-    },
-    {
-      "path": ".github/workflows/test.yml",
-      "sha256": "c0418fa4da4dfef685def61be57f3ddb75ad2a3d11b91bf44f1703237c1be8df"
-    },
-    {
-      "path": ".github/workflows/validate.yml",
-      "sha256": "91fc7fda4cec1459c5dd7e493720e0ec46f5d0241d20d6821b7325885fe20d5a"
-    },
-    {
       "path": "adapters/README.md",
       "sha256": "58a9c9b184b117d8e3b57fecd634504a10723a53cf4aec453d86e1f9d83e983f"
     },
