@@ -53,10 +53,16 @@ jobs:
           cp catalog/*.json site/catalog/
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
+      # deploy-pages requires the run artifact to be named 'github-pages' AND
+      # packaged as a single gzip archive containing one tar; anything else
+      # fails instantly with "No artifacts named \"github-pages\" were found
+      # for this workflow run ..." (api-client.js getArtifactMetadata filters
+      # the run's artifacts by that exact name). upload-pages-artifact — the
+      # documented companion action — produces exactly that contract; plain
+      # upload-artifact (zip, custom name) cannot.
       - name: Upload site artifact
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
-          name: pages-site
           path: site
           retention-days: 7
       - name: Deploy to Pages
