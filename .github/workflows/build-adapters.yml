@@ -49,7 +49,7 @@ jobs:
               host = data["host"]
               for f in data["files"]:
                   rel = f["path"].split("skills/", 1)[1]
-                  actual = hashlib.sha256((root / "build" / "adapters" / f["path"]).read_bytes()).hexdigest()
+                  actual = hashlib.sha256((manifest.parent / f["path"]).read_bytes()).hexdigest()
                   if actual != f["sha256"] or canon.get(rel) != actual:
                       failures.append(f"{host}: {f['path']} hash mismatch vs canonical")
           if failures:
